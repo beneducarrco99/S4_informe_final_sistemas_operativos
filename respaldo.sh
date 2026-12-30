@@ -7,7 +7,7 @@ ORIGEN="$HOME/datos_prueba"
 DESTINO="$HOME/respaldos"
 LOG="$DESTINO/respaldo.log"
 DIAS_RETENCION=6
-FECHA=$(date +%Y%m%d_%H%M%S)
+FECHA=$(date +%Y%m%d_%H%M)
 ARCHIVO="$DESTINO/respaldo_$FECHA.tar.gz"
 
 mkdir -p "$DESTINO"
