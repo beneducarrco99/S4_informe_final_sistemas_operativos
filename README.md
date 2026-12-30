@@ -1,5 +1,8 @@
 # Proyecto de respaldo automatizado
 
+## Desarrollado por
+Benjamin Carrasco Concha. UCSC.
+
 ## Propósito
 Prototipo de script que servira para automatizar el respaldo de carpetas en archivos comprimidos ".tar.gz",
 registrando cada ejecucion en un log bien definido.
